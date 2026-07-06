@@ -94,12 +94,46 @@
    - Must-read papers for LLM-based agents.
    - 适合补理论：记忆、规划、工具使用、multi-agent、人机协作和仿真环境。
 
+### 7. 中文资料和中文友好课程
+
+1. [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) - 约 64.3k stars
+   - 《从零开始构建智能体》，中文原理与实践教程。
+   - 适合作为中文主线，从 agent 基础、工具调用、规划、记忆、多 agent 到项目实践逐步推进。
+
+2. [microsoft/ai-agents-for-beginners 中文版](https://github.com/microsoft/ai-agents-for-beginners/blob/main/translations/zh-CN/README.md) - 约 68.7k stars
+   - 微软 AI Agents for Beginners 官方中文翻译。
+   - 适合系统学习 agent 基础、Agentic RAG、多 agent、MCP、上下文工程和生产化主题。
+
+3. [Hugging Face Agents Course 中文单元](https://github.com/huggingface/agents-course/blob/main/units/zh-CN/unit0/introduction.mdx) - 约 29.8k stars
+   - Hugging Face Agents Course 的中文内容入口。
+   - 适合通过课程和作业补 smolagents、LangGraph、LlamaIndex 等实践。
+
+4. [datawhalechina/Agent-Learning-Hub](https://github.com/datawhalechina/Agent-Learning-Hub) - 约 4.9k stars
+   - AI Agent 学习路线与资料库收集。
+   - 适合做中文资料导航，快速找到论文、教程、项目和路线图。
+
+5. [adongwanai/AgentGuide](https://github.com/adongwanai/AgentGuide) - 约 6.7k stars
+   - AI Agent 开发指南，覆盖 LangGraph 实战、高级 RAG、大模型面试与工程路线。
+   - 适合想把 agent 学习和项目/求职结合起来的人。
+
+6. [WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh) - 约 4.2k stars
+   - 繁中、英文、简中三语 agentic AI 学习路线图。
+   - 适合横向查漏补缺，从 LLM 基础到多 agent 系统都有索引。
+
+7. [WangRongsheng/awesome-LLM-resources](https://github.com/WangRongsheng/awesome-LLM-resources) - 约 8.6k stars
+   - 中文 LLM 资源大全，覆盖 Agent、MCP、RAG、多模态、训练、推理等方向。
+   - 适合扩展到大模型工程全栈。
+
+8. [Haozhe-Xing/agent_learning](https://github.com/Haozhe-Xing/agent_learning) - 约 271 stars
+   - 系统化 AI Agent 开发教程，覆盖 RAG、工具使用、记忆、多 agent、LangChain、LangGraph、MCP 等。
+   - star 不算高，但中文学习结构比较完整，可作为补充实践资料。
+
 ## 建议的 4 周学习节奏
 
 ### 第 1 周：理解 agent 基础
 
-- 读 `microsoft/ai-agents-for-beginners` 前半部分。
-- 完成 `huggingface/agents-course` Unit 1。
+- 中文优先可先读 `datawhalechina/hello-agents` 前几章，或读 `microsoft/ai-agents-for-beginners` 中文版前半部分。
+- 完成 `huggingface/agents-course` Unit 1，英文吃力时先看中文单元。
 - 用 OpenAI Cookbook 或任意 SDK 写一个最小 agent：能调用 1 个工具，能返回结构化结果。
 
 ### 第 2 周：做一个可运行项目
